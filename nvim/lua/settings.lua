@@ -14,12 +14,3 @@ vim.cmd("syntax on")
 
 -- Disable backwards compatibility with Vi
 vim.opt.compatible = false
-
--- Telescope setup
-require('telescope').setup{
-    defaults = {
-        layout_strategy = 'horizontal',
-        sorting_strategy = 'ascending',
-        layout_config = { prompt_position = 'top' }
-    }
-}
